@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "collection": "2026-10-18-v0.0.133",
+  "retromVersion": "v0.0.133",
+  "release": "https://github.com/retrom-project/retrom-images/releases/tag/showcase-2026-10-18-v0.0.133",
+  "screenshotCapture": {
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "devicePixelRatio": 1.5,
+    "output": {
+      "width": 3840,
+      "height": 2160
+    },
+    "locale": "zh-CN",
+    "timezone": "Asia/Shanghai",
+    "browser": "Chromium"
+  },
+  "previewEncoding": {
+    "format": "WebP",
+    "maxWidth": 1920,
+    "maxHeight": 1080,
+    "quality": 88,
+    "encoder": "ImageMagick 7.1.1-43 / libwebp 1.5.0",
+    "method": 6,
+    "sharpYuv": true,
+    "metadataStripped": true,
+    "cropped": false,
+    "upscaled": false
+  },
+  "assets": [
+    {
+      "id": "01-home-arcade",
+      "label": "首页 · 合金弹头主视觉",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "01-home-arcade.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 3217860,
+        "sha256": "944778cca3f82edc09f1b69f523ad2a49e98909ffb2ca90c20dcdbc95da293fc",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/01-home-arcade.png"
+      },
+      "capturedAt": "2026-10-18T13:37:54.136Z"
+    },
+    {
+      "id": "02-home-sonic",
+      "label": "首页 · 索尼克主视觉",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "02-home-sonic.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 3082982,
+        "sha256": "2adba4c54ea64b14e4cfe59db34001385790fc2ece93ab19e9b6f582fab39d97",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/02-home-sonic.png"
+      },
+      "capturedAt": "2026-10-18T13:48:02.059Z",
+      "preview": {
+        "file": "showcase/2026-10-18-v0.0.133/02-home-sonic.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 186038,
+        "sha256": "6e7c0c45e1e26b6a676484aa474dad64edd7241f7ee002be3fedf6c0607bf82f"
+      }
+    },
+    {
+      "id": "03-home-purewhite",
+      "label": "首页 · 纯白之夏主视觉",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "03-home-purewhite.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 3594542,
+        "sha256": "65b6a4616b4eaeecc0ac59c662d2908e1cba338573ae9fbc9f81519565fe59a0",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/03-home-purewhite.png"
+      },
+      "capturedAt": "2026-10-18T14:12:40.714Z",
+      "preview": {
+        "file": "showcase/2026-10-18-v0.0.133/03-home-purewhite.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 181664,
+        "sha256": "653895ba49ee235021459612c2725c4257d8ae9795a1a590f6af4282ef03d6ee"
+      }
+    },
+    {
+      "id": "10-library-overview",
+      "label": "游戏库 · 全平台浏览",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "10-library-overview.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 5590793,
+        "sha256": "ade7236f0841b942b8812b822d863aa353f01cdc6c3afc81ea032f706bb6be25",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/10-library-overview.png"
+      },
+      "capturedAt": "2026-10-18T13:40:15.480Z",
+      "preview": {
+        "file": "showcase/2026-10-18-v0.0.133/10-library-overview.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 352862,
+        "sha256": "27aba202de7e0a2925a2ee73758194db5bb24022b74c9f393c291fa4c8a061ff"
+      }
+    },
+    {
+      "id": "11-library-mario",
+      "label": "游戏库 · 马里奥系列",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "11-library-mario.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 4687733,
+        "sha256": "b2664834fd048755a89a5e27f2143d7ae0130f631327a6aed12e3c99d75a9df8",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/11-library-mario.png"
+      },
+      "capturedAt": "2026-10-18T13:40:18.269Z"
+    },
+    {
+      "id": "20-saves-purewhite",
+      "label": "我的存档 · 原生存档与跨平台进度",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "20-saves-purewhite.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 1525022,
+        "sha256": "a993a33e7b90a464f09b0164a7b5dc87715c768aa54c5f65dca6ab3874cda4e0",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/20-saves-purewhite.png"
+      },
+      "capturedAt": "2026-10-18T14:12:43.270Z"
+    },
+    {
+      "id": "21-saves-sonic",
+      "label": "我的存档 · 多个即时进度",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "21-saves-sonic.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 1330724,
+        "sha256": "a0a0701240d261a92720f0ae0d9e8f695100a86c7b514289b58d88efb77fb1cf",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/21-saves-sonic.png"
+      },
+      "capturedAt": "2026-10-18T13:48:04.814Z",
+      "preview": {
+        "file": "showcase/2026-10-18-v0.0.133/21-saves-sonic.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 143312,
+        "sha256": "7beab28625cde364545342c524e46881e09eb52af145180595eb82a1ac7da66e"
+      }
+    },
+    {
+      "id": "30-favorites-all",
+      "label": "我的收藏 · 跨平台精选与分类导航",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "30-favorites-all.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 5649075,
+        "sha256": "ec47fc7980e0c7d0c4eee29fe976a30583d4e92952265c6880891dc1436693f8",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/30-favorites-all.png"
+      },
+      "capturedAt": "2026-10-18T13:42:01.942Z",
+      "preview": {
+        "file": "showcase/2026-10-18-v0.0.133/30-favorites-all.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 327420,
+        "sha256": "2cb855f2e4f6c2b48c3d7e73ea493ab5d29b6f73e6c18d93b1f7193d09b32ccb"
+      }
+    },
+    {
+      "id": "31-favorites-handheld",
+      "label": "我的收藏 · 掌机时光",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "31-favorites-handheld.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 2494298,
+        "sha256": "da00f723c62202be24a8415c07968d26079b9030d00749fdc17a9770904dedd1",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/31-favorites-handheld.png"
+      },
+      "capturedAt": "2026-10-18T14:12:45.393Z"
+    },
+    {
+      "id": "40-recent-overview",
+      "label": "最近游玩 · 时间顺序",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "40-recent-overview.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 980118,
+        "sha256": "a44470f8f1b45d6da253c23a1c00967aefd0294fe0223cb9cc3c77b8a82f9dad",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/40-recent-overview.png"
+      },
+      "capturedAt": "2026-10-18T14:12:47.713Z",
+      "preview": {
+        "file": "showcase/2026-10-18-v0.0.133/40-recent-overview.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 72076,
+        "sha256": "2c6cb35f4633800be26ab67e32e79fd28da656a15c1fb5c332643c2db9723f2c"
+      }
+    },
+    {
+      "id": "41-recent-by-title",
+      "label": "最近游玩 · 标题视图",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "41-recent-by-title.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 980932,
+        "sha256": "aac11ea6087f4068d7016433a887452d5103189483adf75eb9f85d51b378396a",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/41-recent-by-title.png"
+      },
+      "capturedAt": "2026-10-18T14:12:49.785Z"
+    },
+    {
+      "id": "retrom-promotion-20261018",
+      "label": "Retrom 原创宣传插画",
+      "kind": "generated-promotion",
+      "original": {
+        "file": "retrom-promotion-20261018.png",
+        "width": 1672,
+        "height": 941,
+        "bytes": 1787434,
+        "sha256": "8c175d39d9fbdc35bbf6ae96f10c1a6b0b6bb81218f21006d651f1214f276ae9",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-10-18-v0.0.133/retrom-promotion-20261018.png"
+      },
+      "generatedWith": "OpenAI image generation",
+      "prompt": "showcase/2026-10-18-v0.0.133/promotion-prompt.txt",
+      "preview": {
+        "file": "showcase/2026-10-18-v0.0.133/retrom-promotion-20261018.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 124540,
+        "sha256": "a6f62ed7cf17403aae47dfdaeed1c6e264e20063b1ab53012b8a835406e4e881"
+      }
+    }
+  ],
+  "notes": [
+    "实机截图来自 v0.0.133 的实际页面，展示数据来自专门创建的演示账号。",
+    "截图用于界面展示，不作为全部平台、作品或存档恢复能力的验收证明。",
+    "宣传图是 AI 生成的概念插画，不是实机截图；原图尺寸为 1672×941。"
+  ]
+}
