@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "collection": "2026-12-11-v0.0.225",
+  "retromVersion": "v0.0.225",
+  "retromRuntimeVersion": "v0.155.0",
+  "release": "https://github.com/retrom-project/retrom-images/releases/tag/showcase-2026-12-11-v0.0.225",
+  "screenshotCapture": {
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "devicePixelRatio": 1.5,
+    "output": {
+      "width": 3840,
+      "height": 2160
+    },
+    "locale": "zh-CN",
+    "timezoneId": "Asia/Shanghai",
+    "browser": "Chromium"
+  },
+  "previewEncoding": {
+    "format": "WebP",
+    "maxWidth": 1920,
+    "maxHeight": 1080,
+    "quality": 88,
+    "encoder": "ImageMagick 7.1.1-43 / libwebp 1.5.0",
+    "method": 6,
+    "sharpYuv": true,
+    "metadataStripped": true,
+    "cropped": false,
+    "upscaled": false
+  },
+  "assets": [
+    {
+      "id": "01-home",
+      "label": "首页 · 索尼克2 主视觉与跨平台最近游玩",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "01-home.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 6457572,
+        "sha256": "c5adb6f7de1036a1735f3532dced43d783be2b91f5e305287f039786b5458f58",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/01-home.png"
+      },
+      "capturedAt": "2026-12-11T06:19:51.851Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/01-home.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 342268,
+        "sha256": "0b36721909b499c420d88087682d6c6cfe3da13e34b0dc9d25c633ad0cf39b26"
+      }
+    },
+    {
+      "id": "10-library-overview",
+      "label": "游戏库 · 悬浮目录导航与全平台封面墙",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "10-library-overview.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 6220783,
+        "sha256": "2e217b393a7f261d552ada6491d2d6eff87f45d2661a37b20eb1eb84a674f759",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/10-library-overview.png"
+      },
+      "capturedAt": "2026-12-11T06:20:01.274Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/10-library-overview.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 372094,
+        "sha256": "b0e02e21db972d946f78c674cce4323b1668e346c2570afe323ad9883750947f"
+      }
+    },
+    {
+      "id": "15-game-detail",
+      "label": "游戏详情 · 合金弹头1 资料与进度预览",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "15-game-detail.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 2145228,
+        "sha256": "c4e4ddb7c90dd4c4c4d39a602290768ad82de2e201e1058f8d8fd1d7fafa3d6c",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/15-game-detail.png"
+      },
+      "capturedAt": "2026-12-11T06:20:03.727Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/15-game-detail.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 156940,
+        "sha256": "074eebb5eb576b80db0d5688c945c575f63329d767b77b8fb03b0bd83625a73e"
+      }
+    },
+    {
+      "id": "20-saves-overview",
+      "label": "我的存档 · 索尼克2 与合金弹头1 即时进度",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "20-saves-overview.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 2770606,
+        "sha256": "c9495ce208b901f257887019f1abf9413f887bdbf3cda7a1614ff3ff12428b2f",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/20-saves-overview.png"
+      },
+      "capturedAt": "2026-12-11T06:22:15.210Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/20-saves-overview.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 198376,
+        "sha256": "03f2206f7f8c7d7d7797513b9a17265c9a47d2548784cb2a681820ef85d6f1aa"
+      }
+    },
+    {
+      "id": "30-favorites-all",
+      "label": "我的收藏 · 32 款跨平台精选与分类收藏夹",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "30-favorites-all.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 8303042,
+        "sha256": "09987b16187cc8f87b5f43476c3a85e4f5c8755f6acd55df45bc1a12ee8a160a",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/30-favorites-all.png"
+      },
+      "capturedAt": "2026-12-11T06:20:16.318Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/30-favorites-all.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 462832,
+        "sha256": "ee0f9d6f522ca074bafb77765539013ba11b5ee2cd6987838ee1ded1ef0f03cf"
+      }
+    },
+    {
+      "id": "40-recent-overview",
+      "label": "最近游玩 · 跨平台游玩记录与快捷启动",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "40-recent-overview.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 982828,
+        "sha256": "6cab870ed53d9b67bf92ae6965ad1490473815658d8b9c5e96158b6bc75cdadb",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/40-recent-overview.png"
+      },
+      "capturedAt": "2026-12-11T06:20:18.787Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/40-recent-overview.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 66968,
+        "sha256": "071ab122ce3b5cb69b0c3b30f50409d2d7e2b7ac931ece0d77d0a793bb8162f9"
+      }
+    },
+    {
+      "id": "50-immersive-platforms",
+      "label": "沉浸模式 · 手柄大屏平台与收藏入口",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "50-immersive-platforms.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 3890206,
+        "sha256": "ee693afa8e1794d0f9f351f6ce9cccb2b411a40d19885128e78bcafbe9db941d",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/50-immersive-platforms.png"
+      },
+      "capturedAt": "2026-12-11T06:22:19.391Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/50-immersive-platforms.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 59758,
+        "sha256": "b8bb81bb3948fce3139cdcc3d6968ed20a81881d7fa2429a4d183c349c5a420b"
+      }
+    },
+    {
+      "id": "51-immersive-games",
+      "label": "沉浸模式 · 收藏游戏大屏浏览与简介",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "51-immersive-games.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 4908218,
+        "sha256": "26e18dcae5aa1ef92edb01d2c9bcf0c363c4c393a5c50040302af667d1077b17",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/51-immersive-games.png"
+      },
+      "capturedAt": "2026-12-11T06:22:23.278Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/51-immersive-games.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 162388,
+        "sha256": "4f44724763d8aa55c6e7356667c6f7008dd4607a916cae93bb777fe69b2646a0"
+      }
+    },
+    {
+      "id": "52-immersive-system-menu",
+      "label": "沉浸模式 · 手柄系统菜单",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "52-immersive-system-menu.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 2402520,
+        "sha256": "193896a62c2824d8f6cf82187f021e9d4aa89e42289558e5c836b9793f06c229",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/52-immersive-system-menu.png"
+      },
+      "capturedAt": "2026-12-11T06:22:25.615Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/52-immersive-system-menu.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 26656,
+        "sha256": "7970228a7a7e1e2beae46e2fa4c221723b3b05bb07ff19b6d2c3f1cee599d3e1"
+      }
+    },
+    {
+      "id": "60-player-emulator-settings",
+      "label": "浏览器游玩 · 悬浮模拟器设置栏",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "60-player-emulator-settings.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 166950,
+        "sha256": "90404b8b8aeb8e71b5aacfdca2032c3111e27d53a63d7c348c6640b048e3826e",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/60-player-emulator-settings.png"
+      },
+      "capturedAt": "2026-12-11T06:19:40.582Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/60-player-emulator-settings.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 145530,
+        "sha256": "2c76a8659692102e78d5c5001292490acd8f22a3fdba113903b6b24e4caf8ec0"
+      }
+    },
+    {
+      "id": "61-player-native-display",
+      "label": "浏览器游玩 · 暗黑玻璃原生显示设置面板",
+      "kind": "live-browser-screenshot",
+      "original": {
+        "file": "61-player-native-display.png",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 1729516,
+        "sha256": "9a850eb612c7b0e2fc376a986ce4ce53f96643067348643f4776063b6e906e21",
+        "url": "https://github.com/retrom-project/retrom-images/releases/download/showcase-2026-12-11-v0.0.225/61-player-native-display.png"
+      },
+      "capturedAt": "2026-12-11T06:19:42.175Z",
+      "preview": {
+        "file": "showcase/2026-12-11-v0.0.225/61-player-native-display.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 14126,
+        "sha256": "a1931179e00f1ee85e415b55f54c32e690397a69346da2d7a7df76951f5ceb18"
+      }
+    }
+  ],
+  "notes": [
+    "实机截图来自已部署线上环境的 v0.0.225（配套 retrom-runtime v0.155.0）实际页面，展示数据来自演示账号。",
+    "截图用于界面展示，不作为全部平台、作品或存档恢复能力的验收证明。",
+    "历史批次 showcase/2026-10-18-v0.0.133 及其原创宣传插画继续保留，供既有链接引用。"
+  ]
+}
